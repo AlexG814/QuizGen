@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.idea/
+
+# Local outputs
+generated_quiz.txt
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,307 @@
+Automatic Quiz Generation using RAG
+================================================================================
+
+PDF source: D:\facultate\QuizGen\rag_quiz_generator\pdfs\KernelMethods.pdf
+Topic: main concepts and important information from the document
+
+Generated Quiz:
+--------------------------------------------------------------------------------
+Question 1:
+Question: Which of the following is NOT a problem with kernel funcons?Options:A The Top Graph.B The Boom Graph.C The Kernel K(x, x') for x'=0 and various values of x.D The Boom Graph.Answer:B
+
+Question 2:
+Question: What are the basic steps of kernel regression?Options:A Kernels can be extended to inputs that are symbolic.B Kernels can be extended to inputs that are symbolic.C The Boom Graph: The Kernel K(x, x') for x'=0 and various values of x.D The Boom Graph: The Kernel K(x, x') for x'=0 and various values of x.Answer:B
+
+Question 3:
+Question: Which of the following is NOT the most important information mentioned in this passage? _Options:A A kernel method is needed.B A Symbolic vs. Stascal Interpretaon is important.C The top graph is the top  graph.D A kernel is needed for the main function.Answer:C
+
+Question 4:
+Question: Which of the following methods is an example of a kernel method that bridges the gap between statistical density estimation and predictive modeling? --- Page 27 --- Symbolic and Statistical Learning AIAC (Artificial Intelligence and Applied Computing) Master --- Page 2 --- Symbolic and Statistical Learning AIAC (Artificial Intelligence and Applied Computing) Master --- Page 4 --- Symbolic and Statistical Learning AIAC (Artificial Intelligence and Applied Computing) Master --- Page 9 --- Symbolic and Statistical Learning AIAC (Artificial Intelligence and Applied Computing) Master --- Page 10 --- Symbolic and Statistical Learning AIAC (Artificial Intelligence and Applied Computing) Master --- Page 11 --- Symbolic and Statistical Learning AIAC (Artificial Intelligence and Applied Computing) Master --- Page 12 --- Symbolic and Statistical Learning AIAC (Artificial Intelligence and 
+
+Retrieved Sources:
+--------------------------------------------------------------------------------
+
+SOURCE 1
+Chunk ID: 3
+Similarity score: 0.1189
+Text:
+--- Page 24 ---
+ 
+- To exploit kernel subsƟtuƟon, we need to 
+construct valid kernel funcƟons
+-
+
+
+--- Page 25 ---
+ 
+ 
+Polynomial basis funcƟons
+– The Top Graph: The Basis FuncƟons
+Linear (i=1): The straight green diagonal line.
+Odd Degrees (i=3, 5, 7...): The S-shaped curves.
+Even Degrees (i=2, 4, 6...): The U-shaped parabolas 
+(blue, red, purple).
+- The BoƩom Graph: The Kernel K(x, x') for x'=0 
+and various values of x
+
+
+--- Page 27 ---
+ 
+Alternative approach:
+●
+
+
+--- Page 36 ---
+ 
+- Kernels can be extended to inputs that are symbolic, 
+-
+-
+
+
+--- Page 37 ---
+ 
+-
+-
+-
+
+
+--- Page 38 ---
+ 
+-
+-
+
+
+--- Page 39 ---
+ 
+-
+-
+
+
+--- Page 40 ---
+ 
+urenotes/06_lecturenote_RBF.pdf   
+
+
+--------------------------------------------------------------------------------
+
+SOURCE 2
+Chunk ID: 4
+Similarity score: 0.1125
+Text:
+--- Page 39 ---
+ 
+-
+-
+
+
+--- Page 40 ---
+ 
+urenotes/06_lecturenote_RBF.pdf   
+
+
+
+
+--- Page 42 ---
+ 
+Symbolic vs. StaƟsƟcal InterpretaƟon
+●
+●
+
+
+--- Page 43 ---
+ 
+Is a classic example of a kernel regression method that bridges the 
+gap between statistical density estimation and predictive modeling. 
+
+
+--- Page 46 ---
+ 
+-
+ 
+
+
+--- Page 49 ---
+ 
+-
+-
+
+
+--- Page 50 ---
+ 
+-
+-
+
+
+--- Page 51 ---
+ 
+-
+-
+
+
+--- Page 53 ---
+ 
+ 
+Video lecture from Cambridge:
+hƩp://videolectures.net/gpip06_mackay_gpb/
+--------------------------------------------------------------------------------
+
+SOURCE 3
+Chunk ID: 0
+Similarity score: 0.0688
+Text:
+--- Page 1 ---
+ 
+Symbolic and Statistical Learning
+AIAC (Artiﬁcial Intelligence and Applied Computing) Master
+
+
+--- Page 2 ---
+ 
+Presented linear models for regression and classiﬁcaƟon
+– Focused to learn y(x, w)
+–
+ 
+–
+–
+
+
+--- Page 3 ---
+ 
+Other approach: keep the training data or part of it and use it 
+for deciding on the new data:
+–
+–
+–
+
+
+--- Page 4 ---
+ 
+Linear parametric models can be re-cast into an equivalent 
+‘dual representaƟon’
+–
+–
+
+
+--- Page 5 ---
+ 
+●
+A kernel method works by implicitly mapping data from a low-
+dimensional input space into a much higher-dimensional feature space.
+●
+--------------------------------------------------------------------------------
+
+SOURCE 4
+Chunk ID: 2
+Similarity score: 0.0679
+Text:
+--- Page 11 ---
+ 
+Are symmetric: k(x, x’) = k(x’, x)
+●
+●
+●
+
+
+--- Page 12 ---
+ 
+●
+●
+●
+●
+●
+
+
+--- Page 14 ---
+ 
+Input Space (Original Data): On the left, you see data points (like red and blue 
+dots) that are arranged in a way that a straight line cannot separate them.
+
+
+--- Page 16 ---
+ 
+-
+
+
+--- Page 17 ---
+ 
+-
+-
+
+
+--- Page 18 ---
+ 
+- Seƫng the gradient of J(w) with respect to w 
+
+
+--- Page 23 ---
+ 
+- Work directly in terms of kernels and avoid 
+-
+
+
+--- Page 24 ---
+ 
+- To exploit kernel subsƟtuƟon, we need to 
+construct valid kernel funcƟons
+-
+--------------------------------------------------------------------------------
+
+SOURCE 5
+Chunk ID: 1
+Similarity score: 0.0458
+Text:
+--- Page 6 ---
+ 
+k(x, x’): This is the Kernel Function. it represents the "similarity" 
+between two data points, x and x', in their original input space.
+●
+
+
+--- Page 7 ---
+ 
+●
+Are the bridge that allows us to apply linear algorithms to 
+non-linear problems.
+●
+
+
+--- Page 8 ---
+ 
+●
+●
+●
+
+
+--- Page 9 ---
+ 
+●
+The Challenge: You can't easily "subtract" two logic trees or ﬁnd 
+the "average" of two chemical molecules using standard math.
+●
+●
+
+
+--- Page 10 ---
+ 
+●Kernel Methods remain superior to Deep Learning when:
+–
+–
+–
+
+
+--- Page 11 ---
+ 
+Are symmetric: k(x, x’) = k(x’, x)
+●
+●
+●
+
+
+--- Page 12 ---
+ 
+●
+●
+●
+●
+●
+--------------------------------------------------------------------------------
